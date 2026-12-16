@@ -1,0 +1,11 @@
+export interface ISigup {
+    name:string;
+    email:string;
+    password:string;
+    role?:"attendee" | "organizer";
+}
+
+export interface ILogin {
+    email:string;
+    password:string
+}
